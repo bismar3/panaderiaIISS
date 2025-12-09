@@ -1,0 +1,156 @@
+﻿/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f5f5f5;
+    padding: 0;
+    margin: 0;
+}
+
+/* Navbar superior */
+.navbar {
+    background: #2c3e50;
+    padding: 15px 0;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+    .navbar a {
+        color: white;
+        text-decoration: none;
+        padding: 10px 20px;
+        margin: 0 5px;
+        border-radius: 4px;
+        transition: background 0.3s;
+        display: inline-block;
+    }
+
+        .navbar a:hover {
+            background: #34495e;
+        }
+
+/* Contenedor principal */
+.container {
+    max-width: 1200px;
+    margin: 30px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Títulos */
+h3, h2 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #3498db;
+}
+
+/* Tablas de formulario */
+table {
+    width: 100%;
+    margin: 20px 0;
+}
+
+    table td {
+        padding: 8px;
+    }
+
+/* Inputs y selects */
+input[type="text"],
+input[type="date"],
+input[type="password"],
+select,
+textarea {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+    input[type="text"]:focus,
+    input[type="date"]:focus,
+    select:focus,
+    textarea:focus {
+        outline: none;
+        border-color: #3498db;
+        box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+    }
+
+/* Botones */
+input[type="submit"],
+input[type="button"],
+button {
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    margin: 5px;
+    transition: background 0.3s;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+    input[type="submit"]:hover,
+    input[type="button"]:hover,
+    button:hover {
+        background: #2980b9;
+    }
+
+/* GridView / Tablas de datos */
+table[id*="gv"] {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: white;
+}
+
+    table[id*="gv"] th {
+        background: #34495e;
+        color: white;
+        padding: 12px;
+        text-align: left;
+        font-weight: 600;
+    }
+
+    table[id*="gv"] td {
+        padding: 10px 12px;
+        border-bottom: 1px solid #ecf0f1;
+    }
+
+    table[id*="gv"] tr:hover {
+        background: #f8f9fa;
+    }
+
+/* Labels */
+label {
+    display: block;
+    margin: 10px 0;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+/* Mensajes y alertas */
+span[id*="lbl"] {
+    display: block;
+    padding: 12px 20px;
+    margin: 15px 0;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+/* Espaciado */
+br {
+    display: block;
+    margin: 10px 0;
+}

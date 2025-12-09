@@ -1,0 +1,79 @@
+## Visual Studio
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# Visual Studio cache/options
+.vs/
+
+# MSTest test Results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# NuGet Packages
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+# Visual Studio cache files
+*.cache
+*.vspscc
+*.vssscc
+
+# Backup & report files
+_UpgradeReport_Files/
+Backup*/
+UpgradeLog*.XML
+
+# Publish profiles
+*.pubxml
+*.publishproj
+
+# SQL Server files
+*.mdf
+*.ldf
+*.ndf
+
+# Business Intelligence projects
+*.rdl.data
+*.bim.layout
+*.bim_*.settings
+
+# Node (si usas npm)
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+
+# Archivos temporales
+*.tmp
+*.temp
+*.swp
+*~
+
+# Configuración local (NO subir contraseñas)
+Web.config
+App.config
+
+# Carpeta de imágenes QR generadas
+PRESENTACION/objet/*.jpg
+PRESENTACION/objet/*.png
+!PRESENTACION/objet/.gitkeep
